@@ -1,6 +1,6 @@
 {
-  "last_updated": "07 Dec 2026, 08:00:35 PM BST",
-  "last_updated_iso": "2026-12-07T14:00:35.787Z",
+  "last_updated": "07 Dec 2026, 08:10:20 PM BST",
+  "last_updated_iso": "2026-12-07T14:10:20.528Z",
   "total_events": 268,
   "live_match": 6,
   "events": [
@@ -311,6 +311,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "SporTV BR FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
         }
       ],
       "status": "LIVE"
