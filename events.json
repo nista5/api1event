@@ -1,8 +1,8 @@
 {
-  "last_updated": "07 Dec 2026, 11:00:29 AM BST",
-  "last_updated_iso": "2026-12-07T05:00:29.270Z",
+  "last_updated": "07 Dec 2026, 11:10:17 AM BST",
+  "last_updated_iso": "2026-12-07T05:10:17.195Z",
   "total_events": 270,
-  "live_match": 2,
+  "live_match": 3,
   "events": [
     {
       "id": "3560",
@@ -73,6 +73,29 @@
           "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796592027-0-0-0a450fb6443667c324cc6015b691a6c3",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3748",
+      "date": "11/12/2026",
+      "time": "10:30 AM",
+      "league": "Cricket | ACC Women's U19 Asia Cup",
+      "team1": "Pakistan Women U19",
+      "team2": "Thailand Women U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/187754/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4730/image",
+      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server 1",
+          "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
+          "referer": "",
+          "userAgent": "",
           "drm": ""
         }
       ],
@@ -1813,21 +1836,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
       "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3748",
-      "date": "11/12/2026",
-      "time": "10:30 AM",
-      "league": "Cricket | ACC Women's U19 Asia Cup",
-      "team1": "Pakistan Women U19",
-      "team2": "Thailand Women U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/187754/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/4730/image",
-      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
       "isHot": false,
       "visibility": "public",
       "streams": [],
