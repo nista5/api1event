@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 02:00:44 AM BST",
-  "last_updated_iso": "2026-12-07T20:00:44.228Z",
+  "last_updated": "08 Dec 2026, 02:10:23 AM BST",
+  "last_updated_iso": "2026-12-07T20:10:23.678Z",
   "total_events": 304,
   "live_match": 7,
   "events": [
@@ -281,6 +281,20 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "HD QUALITY",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/10472662_tsc.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "LOW QUALITY",
+          "url": "http://193.47.62.50/hls/F666Q.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -386,6 +400,20 @@
           "name": "Tapmad - Aq",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "HD QUALITY",
+          "url": "https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "LOW QUALITY",
+          "url": "http://193.47.62.50/hls/F666QQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -4881,7 +4909,7 @@
       "id": "3946",
       "date": "10/12/2026",
       "time": "8:00 PM",
-      "league": "Football | U17 World Championship - Semi Finals",
+      "league": "Football | U17 World Championship",
       "team1": "Spain U17",
       "team2": "Senegal U17",
       "logo1": "https://img.sofascore.com/api/v1/team/4698/image",
@@ -4896,7 +4924,7 @@
       "id": "3947",
       "date": "10/12/2026",
       "time": "11:00 PM",
-      "league": "Football | U17 World Championship - Semi Finals",
+      "league": "Football | U17 World Championship",
       "team1": "France U17",
       "team2": "Italy U17",
       "logo1": "https://img.sofascore.com/api/v1/team/4481/image",
