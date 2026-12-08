@@ -1,6 +1,6 @@
 {
-  "last_updated": "08 Dec 2026, 05:30:23 PM BST",
-  "last_updated_iso": "2026-12-08T11:30:23.831Z",
+  "last_updated": "08 Dec 2026, 05:40:20 PM BST",
+  "last_updated_iso": "2026-12-08T11:40:20.561Z",
   "total_events": 316,
   "live_match": 6,
   "events": [
@@ -2639,7 +2639,7 @@
       "id": "3671",
       "date": "09/12/2026",
       "time": "8:20 AM",
-      "league": "Cricket | Test",
+      "league": "Cricket | ICC Test Championship",
       "team1": "Australia",
       "team2": "New Zealand",
       "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
