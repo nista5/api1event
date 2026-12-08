@@ -1,8 +1,8 @@
 {
-  "last_updated": "09 Dec 2026, 12:20:20 AM BST",
-  "last_updated_iso": "2026-12-08T18:20:20.846Z",
+  "last_updated": "09 Dec 2026, 12:30:27 AM BST",
+  "last_updated_iso": "2026-12-08T18:30:27.770Z",
   "total_events": 306,
-  "live_match": 6,
+  "live_match": 8,
   "events": [
     {
       "id": "3643",
@@ -419,6 +419,52 @@
       "status": "LIVE"
     },
     {
+      "id": "3660",
+      "date": "09/12/2026",
+      "time": "1:45 AM",
+      "league": "Football | Championship",
+      "team1": "Wrexham",
+      "team2": "Charlton",
+      "logo1": "https://img.sofascore.com/api/v1/team/64/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/47/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:1.png/v2/Competitions/light/1",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel30.flv?wsSecret=105237fab9dbe12e8072915a64b7415d&wsABSTime=1796793963",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel30/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3661",
+      "date": "09/12/2026",
+      "time": "1:45 AM",
+      "league": "Football | Championship",
+      "team1": "Swansea",
+      "team2": "Bolton",
+      "logo1": "https://img.sofascore.com/api/v1/team/74/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/5/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:1.png/v2/Competitions/light/1",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel32.flv?wsSecret=1d76ccc0231c53673258684e8a5ead0e&wsABSTime=1796793932",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel32/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "2",
       "date": "09/12/2026",
       "time": "4:20 AM",
@@ -477,36 +523,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3660",
-      "date": "09/12/2026",
-      "time": "1:45 AM",
-      "league": "Football | Championship",
-      "team1": "Wrexham",
-      "team2": "Charlton",
-      "logo1": "https://img.sofascore.com/api/v1/team/64/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/47/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:1.png/v2/Competitions/light/1",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3661",
-      "date": "09/12/2026",
-      "time": "1:45 AM",
-      "league": "Football | Championship",
-      "team1": "Swansea",
-      "team2": "Bolton",
-      "logo1": "https://img.sofascore.com/api/v1/team/74/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/5/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:1.png/v2/Competitions/light/1",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3662",
