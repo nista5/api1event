@@ -1,9 +1,32 @@
 {
-  "last_updated": "08 Dec 2026, 08:40:20 AM BST",
-  "last_updated_iso": "2026-12-08T02:40:20.674Z",
+  "last_updated": "08 Dec 2026, 08:50:18 AM BST",
+  "last_updated_iso": "2026-12-08T02:50:18.913Z",
   "total_events": 298,
-  "live_match": 1,
+  "live_match": 2,
   "events": [
+    {
+      "id": "3643",
+      "date": "08/12/2026",
+      "time": "8:30 AM",
+      "league": "Cricket | ILT20 2026",
+      "team1": "Dubai Capitals",
+      "team2": "Sharjah Warriorz",
+      "logo1": "https://cricketvectors.akamaized.net/Teams/M4.png",
+      "logo2": "https://cricketvectors.akamaized.net/Teams/M7.png",
+      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server 1",
+          "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8",
+          "referer": "",
+          "userAgent": "",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
     {
       "id": "3748",
       "date": "11/12/2026",
@@ -26,21 +49,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3643",
-      "date": "08/12/2026",
-      "time": "8:30 PM",
-      "league": "Cricket | ILT20 2026",
-      "team1": "Dubai Capitals",
-      "team2": "Sharjah Warriorz",
-      "logo1": "https://cricketvectors.akamaized.net/Teams/M4.png",
-      "logo2": "https://cricketvectors.akamaized.net/Teams/M7.png",
-      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3635",
