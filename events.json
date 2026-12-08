@@ -1,8 +1,8 @@
 {
-  "last_updated": "08 Dec 2026, 08:40:33 PM BST",
-  "last_updated_iso": "2026-12-08T14:40:33.383Z",
+  "last_updated": "08 Dec 2026, 08:50:20 PM BST",
+  "last_updated_iso": "2026-12-08T14:50:20.739Z",
   "total_events": 312,
-  "live_match": 6,
+  "live_match": 7,
   "events": [
     {
       "id": "3952",
@@ -267,6 +267,43 @@
           "name": "T SPORTS HD",
           "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3956",
+      "date": "08/12/2026",
+      "time": "9:00 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "Bayern U19",
+      "team2": "Slavia Praha U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/2672/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2216/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-21.flv?auth_key=3000001796739626-0-0-3355b8e39e228893962bd918dcc4f059",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-21/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8?",
+          "referer": "https://xlz.domainkqt.cc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -4688,21 +4725,6 @@
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3956",
-      "date": "08/12/2026",
-      "time": "9:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Bayern U19",
-      "team2": "Slavia Praha U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/2672/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2216/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
       "streams": [],
       "status": "ENDED"
     },
