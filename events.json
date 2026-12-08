@@ -1,8 +1,8 @@
 {
-  "last_updated": "08 Dec 2026, 06:10:20 PM BST",
-  "last_updated_iso": "2026-12-08T12:10:20.607Z",
+  "last_updated": "08 Dec 2026, 06:20:20 PM BST",
+  "last_updated_iso": "2026-12-08T12:20:20.457Z",
   "total_events": 316,
-  "live_match": 6,
+  "live_match": 8,
   "events": [
     {
       "id": "3948",
@@ -153,6 +153,87 @@
           "name": "Server - 2",
           "url": "https://live1920.myloventransitcdn.com/livecdn/channel-20.flv?auth_key=3000001796721958-0-0-930edc1e1c0b79ba829973e9dc5c4983",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3952",
+      "date": "08/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "Napoli U19",
+      "team2": "Club Brugge U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/2714/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2888/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001796729036-0-0-de1e09b1d1482bc6c228388aa5dd13f5",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "http://193.47.62.55/hls/GTGTGTAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3953",
+      "date": "08/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "Roma U20",
+      "team2": "Sporting U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/2702/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3001/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-8.flv?auth_key=3000001796728823-0-0-b1c1ba483cdf1e5cf0262fb43eeb00b5",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.m3u8?auth_key=3000001796706847-0-0-1ce315cc8f8a0f72721661bb75fefcea",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -2242,36 +2323,6 @@
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3952",
-      "date": "08/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Napoli U19",
-      "team2": "Club Brugge U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/2714/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2888/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3953",
-      "date": "08/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Roma U20",
-      "team2": "Sporting U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/2702/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3001/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
       "streams": [],
       "status": "ENDED"
     },
