@@ -1,8 +1,8 @@
 {
-  "last_updated": "10 Dec 2026, 12:40:21 AM BST",
-  "last_updated_iso": "2026-12-09T18:40:21.791Z",
+  "last_updated": "10 Dec 2026, 12:50:18 AM BST",
+  "last_updated_iso": "2026-12-09T18:50:18.186Z",
   "total_events": 362,
-  "live_match": 6,
+  "live_match": 7,
   "events": [
     {
       "id": "3670",
@@ -137,6 +137,13 @@
           "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hdl4.hzzdkj.cn/live/73222189.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -235,6 +242,43 @@
           "name": "Tapmad - (bd)",
           "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hdl4.hzzdkj.cn/live/64551271.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3",
+      "date": "10/12/2026",
+      "time": "1:00 AM",
+      "league": "Football | Laliga",
+      "team1": "Rayo Vallecano",
+      "team2": "Athletic Bilbao",
+      "logo1": "https://img.sofascore.com/api/v1/team/2818/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2825/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796840752-0-0-d1b4dff36a3abdb5bf20cb77cb7013d7",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -351,21 +395,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3",
-      "date": "10/12/2026",
-      "time": "1:00 AM",
-      "league": "Football | Laliga",
-      "team1": "Rayo Vallecano",
-      "team2": "Athletic Bilbao",
-      "logo1": "https://img.sofascore.com/api/v1/team/2818/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2825/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3699",
