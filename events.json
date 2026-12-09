@@ -1,8 +1,8 @@
 {
-  "last_updated": "09 Dec 2026, 09:00:33 PM BST",
-  "last_updated_iso": "2026-12-09T15:00:33.224Z",
-  "total_events": 376,
-  "live_match": 14,
+  "last_updated": "09 Dec 2026, 09:10:26 PM BST",
+  "last_updated_iso": "2026-12-09T15:10:26.732Z",
+  "total_events": 372,
+  "live_match": 10,
   "events": [
     {
       "id": "1",
@@ -35,161 +35,6 @@
           "name": "SKY CRICKET - aq",
           "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
           "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3959",
-      "date": "09/12/2026",
-      "time": "6:30 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "LASK Linz U19",
-      "team2": "Fenerbahçe U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/2058/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3052/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=92bee07c2ecf701a361af3247a3bafd9&wsABSTime=1796858569",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3960",
-      "date": "09/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Arsenal U19",
-      "team2": "Real Madrid U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/42/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2829/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-20.flv?auth_key=3000001796815204-0-0-05f8aef393a326491f747abf0da0597f",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=7becf49f5bfca4ba8acd4102d51584c6&txTime=6b198cda",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 4",
-          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796818570-0-0-a58fc9cfed334be7c159c75b0c6f9b56",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 5",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
-        },
-        {
-          "name": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
-        },
-        {
-          "name": "Server - 6",
-          "url": "http://193.47.62.41/hls/KTTTAAq.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3961",
-      "date": "09/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Dortmund U19",
-      "team2": "Inter U20",
-      "logo1": "https://img.sofascore.com/api/v1/team/2673/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2697/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796815286-0-0-e3b4179fd4a67dc03a388a86b0ba0632",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3962",
-      "date": "09/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Lens U19",
-      "team2": "Bodo/Glimt U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/1648/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/656/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796815381-0-0-a76c28d2afa1c58d5105124c404d86f4",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -484,6 +329,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "http://193.47.62.50/hls/GTGTGT.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -526,6 +378,27 @@
           "name": "Server - 4",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce"
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce"
+        },
+        {
+          "name": "Server - 5",
+          "url": "http://193.47.62.50/hls/GTGTGTA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
