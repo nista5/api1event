@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 06:50:21 PM BST",
-  "last_updated_iso": "2026-12-09T12:50:21.152Z",
+  "last_updated": "09 Dec 2026, 07:00:39 PM BST",
+  "last_updated_iso": "2026-12-09T13:00:39.034Z",
   "total_events": 379,
   "live_match": 10,
   "events": [
@@ -229,6 +229,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
+        },
+        {
+          "name": "Server - 6",
+          "url": "http://193.47.62.41/hls/KTTTAAq.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
