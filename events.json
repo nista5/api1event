@@ -1,8 +1,8 @@
 {
-  "last_updated": "09 Dec 2026, 06:10:19 PM BST",
-  "last_updated_iso": "2026-12-09T12:10:19.493Z",
+  "last_updated": "09 Dec 2026, 06:20:27 PM BST",
+  "last_updated_iso": "2026-12-09T12:20:27.583Z",
   "total_events": 379,
-  "live_match": 6,
+  "live_match": 7,
   "events": [
     {
       "id": "1",
@@ -139,6 +139,29 @@
           "name": "Server - 1",
           "url": "https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=1a44aa16dced3c72dd5433f5fd381bdb&wsABSTime=1796855220",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel7/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3959",
+      "date": "09/12/2026",
+      "time": "6:30 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "LASK Linz U19",
+      "team2": "Fenerbahçe U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/2058/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3052/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=92bee07c2ecf701a361af3247a3bafd9&wsABSTime=1796858569",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -4266,21 +4289,6 @@
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3959",
-      "date": "09/12/2026",
-      "time": "6:30 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "LASK Linz U19",
-      "team2": "Fenerbahçe U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/2058/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3052/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
       "streams": [],
       "status": "ENDED"
     },
