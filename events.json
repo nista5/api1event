@@ -1,8 +1,8 @@
 {
-  "last_updated": "09 Dec 2026, 09:30:25 PM BST",
-  "last_updated_iso": "2026-12-09T15:30:25.099Z",
+  "last_updated": "09 Dec 2026, 09:40:19 PM BST",
+  "last_updated_iso": "2026-12-09T15:40:19.259Z",
   "total_events": 372,
-  "live_match": 11,
+  "live_match": 14,
   "events": [
     {
       "id": "1",
@@ -457,6 +457,124 @@
       "status": "LIVE"
     },
     {
+      "id": "3657",
+      "date": "09/12/2026",
+      "time": "10:00 PM",
+      "league": "Football | AFC Champions League Two",
+      "team1": "Al Khalidiyah",
+      "team2": "Kuwait SC",
+      "logo1": "https://img.sofascore.com/api/v1/team/371631/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/32525/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v6/Competitions/light/568",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel16.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-16.flv?auth_key=3000001796825974-0-0-456527dbee778f54cf26dc5eca97db45",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-16/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3658",
+      "date": "09/12/2026",
+      "time": "10:00 PM",
+      "league": "Football | AFC Champions League Two",
+      "team1": "Al Rayyan",
+      "team2": "Al Taawoun",
+      "logo1": "https://img.sofascore.com/api/v1/team/40660/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/56021/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v6/Competitions/light/568",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-6.flv?auth_key=3000001796825975-0-0-f87f4e9a61961a097c0bf072be8ffde9",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://pull.niues.live/live/stream-603914_lhd.m3u8?auth_key=1796822230-0-0-4cd0307040ca373599312a884c243cce",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://pull.niues.live/live/stream-9912136_lhd.m3u8?auth_key=1796822170-0-0-9406459572ee9ef3ccce7deb51c1ccdb",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3659",
+      "date": "09/12/2026",
+      "time": "10:00 PM",
+      "league": "Football | AFC Champions League Two",
+      "team1": "Al Nahda",
+      "team2": "Al Faisaly",
+      "logo1": "https://img.sofascore.com/api/v1/team/40648/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/47482/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v6/Competitions/light/568",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-2.flv?auth_key=3000001796825975-0-0-7222835ae9e16c82e319138627f05d90",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3671",
       "date": "10/12/2026",
       "time": "8:20 AM",
@@ -529,51 +647,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3657",
-      "date": "09/12/2026",
-      "time": "10:00 PM",
-      "league": "Football | AFC Champions League Two",
-      "team1": "Al Khalidiyah",
-      "team2": "Kuwait SC",
-      "logo1": "https://img.sofascore.com/api/v1/team/371631/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/32525/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v6/Competitions/light/568",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3658",
-      "date": "09/12/2026",
-      "time": "10:00 PM",
-      "league": "Football | AFC Champions League Two",
-      "team1": "Al Rayyan",
-      "team2": "Al Taawoun",
-      "logo1": "https://img.sofascore.com/api/v1/team/40660/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/56021/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v6/Competitions/light/568",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3659",
-      "date": "09/12/2026",
-      "time": "10:00 PM",
-      "league": "Football | AFC Champions League Two",
-      "team1": "Al Nahda",
-      "team2": "Al Faisaly",
-      "logo1": "https://img.sofascore.com/api/v1/team/40648/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/47482/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:171.png/v6/Competitions/light/568",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3670",
