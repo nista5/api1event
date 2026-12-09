@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 06:40:19 PM BST",
-  "last_updated_iso": "2026-12-09T12:40:19.504Z",
+  "last_updated": "09 Dec 2026, 06:50:21 PM BST",
+  "last_updated_iso": "2026-12-09T12:50:21.152Z",
   "total_events": 379,
   "live_match": 10,
   "events": [
@@ -215,6 +215,20 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886"
         }
       ],
       "status": "LIVE"
