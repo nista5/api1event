@@ -1,6 +1,6 @@
 {
-  "last_updated": "09 Dec 2026, 05:30:25 PM BST",
-  "last_updated_iso": "2026-12-09T11:30:25.095Z",
+  "last_updated": "09 Dec 2026, 05:40:19 PM BST",
+  "last_updated_iso": "2026-12-09T11:40:19.744Z",
   "total_events": 379,
   "live_match": 6,
   "events": [
@@ -30,6 +30,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
+        },
+        {
+          "name": "SKY CRICKET - aq",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
