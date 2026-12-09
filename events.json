@@ -1,8 +1,8 @@
 {
-  "last_updated": "09 Dec 2026, 06:30:25 PM BST",
-  "last_updated_iso": "2026-12-09T12:30:25.847Z",
+  "last_updated": "09 Dec 2026, 06:40:19 PM BST",
+  "last_updated_iso": "2026-12-09T12:40:19.504Z",
   "total_events": 379,
-  "live_match": 7,
+  "live_match": 10,
   "events": [
     {
       "id": "1",
@@ -162,6 +162,117 @@
           "name": "Server - 1",
           "url": "https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=92bee07c2ecf701a361af3247a3bafd9&wsABSTime=1796858569",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3960",
+      "date": "09/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "Arsenal U19",
+      "team2": "Real Madrid U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/42/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2829/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-20.flv?auth_key=3000001796815204-0-0-05f8aef393a326491f747abf0da0597f",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=7becf49f5bfca4ba8acd4102d51584c6&txTime=6b198cda",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796818570-0-0-a58fc9cfed334be7c159c75b0c6f9b56",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3961",
+      "date": "09/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "Dortmund U19",
+      "team2": "Inter U20",
+      "logo1": "https://img.sofascore.com/api/v1/team/2673/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2697/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-13.flv?auth_key=3000001796815286-0-0-e3b4179fd4a67dc03a388a86b0ba0632",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3962",
+      "date": "09/12/2026",
+      "time": "7:00 PM",
+      "league": "Football | UEFA Youth League",
+      "team1": "Lens U19",
+      "team2": "Bodo/Glimt U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/1648/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/656/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel14.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-14.flv?auth_key=3000001796815381-0-0-a76c28d2afa1c58d5105124c404d86f4",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -4289,51 +4400,6 @@
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3960",
-      "date": "09/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Arsenal U19",
-      "team2": "Real Madrid U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/42/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2829/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3961",
-      "date": "09/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Dortmund U19",
-      "team2": "Inter U20",
-      "logo1": "https://img.sofascore.com/api/v1/team/2673/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2697/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3962",
-      "date": "09/12/2026",
-      "time": "7:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Lens U19",
-      "team2": "Bodo/Glimt U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/1648/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/656/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "unpublic",
       "streams": [],
       "status": "ENDED"
     },
