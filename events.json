@@ -1,120 +1,9 @@
 {
-  "last_updated": "09 Dec 2026, 10:10:21 PM BST",
-  "last_updated_iso": "2026-12-09T16:10:21.213Z",
-  "total_events": 370,
-  "live_match": 12,
+  "last_updated": "09 Dec 2026, 10:20:22 PM BST",
+  "last_updated_iso": "2026-12-09T16:20:22.382Z",
+  "total_events": 368,
+  "live_match": 11,
   "events": [
-    {
-      "id": "1",
-      "date": "09/12/2026",
-      "time": "2:00 PM",
-      "league": "Cricket | Test International, Women",
-      "team1": "South Africa Women",
-      "team2": "India Women",
-      "logo1": "https://img.sofascore.com/api/v1/team/213118/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/213119/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
-        },
-        {
-          "name": "willow - alt",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
-        },
-        {
-          "name": "SKY CRICKET - aq",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3669",
-      "date": "09/12/2026",
-      "time": "8:00 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Mohun Bagan",
-      "team2": "Bengaluru",
-      "logo1": "https://img.sofascore.com/api/v1/team/370834/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/118670/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "sonyliv - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
-        },
-        {
-          "name": "sonyliv - alt",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142"
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel4.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-4.flv?auth_key=3000001796822439-0-0-b9e55ef90cf403d11b201f1e248a26ae",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-4/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.41/hls/KTTTAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3963",
-      "date": "09/12/2026",
-      "time": "8:00 PM",
-      "league": "Football | UEFA Youth League",
-      "team1": "Stuttgart U19",
-      "team2": "Lille U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/2677/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/1643/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/2132/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=cf42aa002424b58df34d0543ac9e4abf&wsABSTime=1796866058",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel25/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
     {
       "id": "3672",
       "date": "09/12/2026",
@@ -501,6 +390,57 @@
       "status": "LIVE"
     },
     {
+      "id": "3670",
+      "date": "09/12/2026",
+      "time": "11:00 PM",
+      "league": "Football | FIFA Intercontinental Cup",
+      "team1": "Palmeiras",
+      "team2": "Deportivo Toluca",
+      "logo1": "https://img.sofascore.com/api/v1/team/1963/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/1931/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v13/Competitions/light/8268",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Bein Sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "beIN SPANISH - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "name": "SporTV BR FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-19.flv?auth_key=3000001796829867-0-0-e5e7c1160fb70868fd000757c145a49d",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3671",
       "date": "10/12/2026",
       "time": "8:20 AM",
@@ -552,6 +492,43 @@
       "status": "LIVE"
     },
     {
+      "id": "1",
+      "date": "10/12/2026",
+      "time": "2:00 PM",
+      "league": "Cricket | Test International, Women",
+      "team1": "South Africa Women",
+      "team2": "India Women",
+      "logo1": "https://img.sofascore.com/api/v1/team/213118/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/213119/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "Y2UyM2E1ODUzMGJkYWY1ZTZjMmI0YTQ4MTQ2ZDYzNjg6MzJmYmUyYjFmMjYxMTA2MmViODdmNjY2YjJiMjBhNDY="
+        },
+        {
+          "name": "SKY CRICKET - aq",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3748",
       "date": "11/12/2026",
       "time": "10:30 AM",
@@ -573,21 +550,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3670",
-      "date": "09/12/2026",
-      "time": "11:00 PM",
-      "league": "Football | FIFA Intercontinental Cup",
-      "team1": "Palmeiras",
-      "team2": "Deportivo Toluca",
-      "logo1": "https://img.sofascore.com/api/v1/team/1963/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/1931/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:54.png/v13/Competitions/light/8268",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3651",
