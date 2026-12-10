@@ -1,8 +1,8 @@
 {
-  "last_updated": "10 Dec 2026, 09:30:26 PM BST",
-  "last_updated_iso": "2026-12-10T15:30:26.345Z",
+  "last_updated": "10 Dec 2026, 09:40:25 PM BST",
+  "last_updated_iso": "2026-12-10T15:40:25.321Z",
   "total_events": 399,
-  "live_match": 8,
+  "live_match": 9,
   "events": [
     {
       "id": "1",
@@ -360,6 +360,50 @@
       "status": "LIVE"
     },
     {
+      "id": "3714",
+      "date": "10/12/2026",
+      "time": "10:00 PM",
+      "league": "Cricket | T20 International",
+      "team1": "South Africa",
+      "team2": "Bangladesh",
+      "logo1": "https://img.sofascore.com/api/v1/team/187747/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49"
+        },
+        {
+          "name": "SKY CRICKET FHD",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "T SPORTS HD",
+          "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3671",
       "date": "11/12/2026",
       "time": "8:20 AM",
@@ -446,21 +490,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3714",
-      "date": "10/12/2026",
-      "time": "10:00 PM",
-      "league": "Cricket | T20 International",
-      "team1": "South Africa",
-      "team2": "Bangladesh",
-      "logo1": "https://img.sofascore.com/api/v1/team/187747/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187744/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3708",
