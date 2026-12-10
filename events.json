@@ -1,7 +1,7 @@
 {
-  "last_updated": "10 Dec 2026, 06:50:28 PM BST",
-  "last_updated_iso": "2026-12-10T12:50:28.892Z",
-  "total_events": 403,
+  "last_updated": "10 Dec 2026, 07:00:30 PM BST",
+  "last_updated_iso": "2026-12-10T13:00:30.632Z",
+  "total_events": 402,
   "live_match": 7,
   "events": [
     {
@@ -923,21 +923,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/1291/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2955/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3747",
-      "date": "11/12/2026",
-      "time": "8:20 AM",
-      "league": "Cricket | Trans-Tasman Trophy",
-      "team1": "Australia",
-      "team2": "New Zealand",
-      "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
