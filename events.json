@@ -1,6 +1,6 @@
 {
-  "last_updated": "11 Dec 2026, 02:20:20 AM BST",
-  "last_updated_iso": "2026-12-10T20:20:20.532Z",
+  "last_updated": "11 Dec 2026, 02:30:24 AM BST",
+  "last_updated_iso": "2026-12-10T20:30:24.567Z",
   "total_events": 374,
   "live_match": 21,
   "events": [
@@ -81,6 +81,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvwBhprGwVwA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGQtM2VjNS03M2I2LTgxMzQtMDAzNGEwM2IyZDQ3GQE4oQWhAnghL3BsYXliYWNrL20vc2JjdHdkZ2dxZC9zYmN0d2RnZ3FkWCBebd-i2iP7uDSXqqQO6LbCefCZ1P5NNjeikZJs_vWhiQ/fra-nitro/playback/m/sbctwdggqd/sbctwdggqd/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "69a6a871717c5f65e2d3cddd415d3ef9:6c305e7daf3c67c0da3c681d1ccc6f60"
         }
       ],
       "status": "LIVE"
@@ -118,6 +125,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://a170live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsunBhprGwUnA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtMjJhOS03NWQ5LWI1MzUtMWU0N2ZkOTRjMWRmGQE4oQWhAnghL3BsYXliYWNrL20vM2RpcDBhcHhpdC8zZGlwMGFweGl0WCBTschcm9dzz3A2Tj_YIBJfMUA6bjXvqVCZi9rjdb2o3w/fra-nitro/playback/m/3dip0apxit/3dip0apxit/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "8f85c25933fe21ca96bd0ca464322b55:4b34c13424fbb67d5d555a3a3aaaa623"
         }
       ],
       "status": "LIVE"
@@ -169,6 +183,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvHBhprGwVHA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYTA5Yi03MTc1LWI3NTMtZjI3NjFjYjE0YjM5GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCCIg7mkK03LeStOf-wdL-GAUDHY9xPYdyNNiiEACwsCWA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926"
         }
       ],
       "status": "LIVE"
@@ -199,6 +220,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvQBhprGwVQA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYzA1NS03NmVlLWFkNWItMmU2NWRmYzA3ZTk0GQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCCw09XnI-l_MN5rK5L2xA3ANE0Ln_Gv9MjIgUC4BmASMw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "12418be9de0ac666be488f79a7de55c2:628c1abea25b265ac4ae6af7cd422d9a"
         }
       ],
       "status": "LIVE"
@@ -236,6 +264,20 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606"
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606"
         }
       ],
       "status": "LIVE"
@@ -273,6 +315,20 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25"
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25"
         }
       ],
       "status": "LIVE"
@@ -317,6 +373,13 @@
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://a114live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvfBhprGwVfA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtZmU1Mi03NjcxLTg5YzMtNzY5Njc5ODFlZTlmGQE4oQWhAnghL3BsYXliYWNrL20vdDc0cDBxZGZpeC90NzRwMHFkZml4WCCODQI3xLtVuiRUx4X-I1zTLZ5M9EVFYSKdxBxN0iKD2A/fra-nitro/playback/m/t74p0qdfix/t74p0qdfix/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "4924a1a8892a29647e2e2fe70711fed0:0795b98b83683a9e329f7ff695bf39f1"
         }
       ],
       "status": "LIVE"
