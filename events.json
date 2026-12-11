@@ -1,8 +1,8 @@
 {
-  "last_updated": "12 Dec 2026, 02:20:19 AM BST",
-  "last_updated_iso": "2026-12-11T20:20:19.798Z",
-  "total_events": 347,
-  "live_match": 8,
+  "last_updated": "12 Dec 2026, 02:30:23 AM BST",
+  "last_updated_iso": "2026-12-11T20:30:23.753Z",
+  "total_events": 346,
+  "live_match": 9,
   "events": [
     {
       "id": "3779",
@@ -260,6 +260,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "FUBO SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
         }
       ],
       "status": "LIVE"
@@ -367,6 +374,57 @@
           "name": "Server - 7",
           "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://hlsdemo2.furcaloid.com/live/00586099.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.44/hls/EIIIQQQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3794",
+      "date": "12/12/2026",
+      "time": "2:15 AM",
+      "league": "Football | Liga Portugal",
+      "team1": "Viseu",
+      "team2": "Arouca",
+      "logo1": "https://img.sofascore.com/api/v1/team/3022/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/25777/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-24.flv?auth_key=3000001797017098-0-0-bdbfc7335acc49cda36aa2dda91b3256",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -523,36 +581,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3794",
-      "date": "12/12/2026",
-      "time": "2:15 AM",
-      "league": "Football | Liga Portugal",
-      "team1": "Viseu",
-      "team2": "Arouca",
-      "logo1": "https://img.sofascore.com/api/v1/team/3022/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/25777/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "UPCOMING"
-    },
-    {
-      "id": "3810",
-      "date": "12/12/2026",
-      "time": "8:20 AM",
-      "league": "Cricket | Trans-Tasman Trophy",
-      "team1": "Australia",
-      "team2": "New Zealand",
-      "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "UPCOMING"
     },
     {
       "id": "3811",
