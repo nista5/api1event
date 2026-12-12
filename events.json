@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 03:50:18 PM BST",
-  "last_updated_iso": "2026-12-12T09:50:18.332Z",
+  "last_updated": "12 Dec 2026, 04:00:27 PM BST",
+  "last_updated_iso": "2026-12-12T10:00:27.935Z",
   "total_events": 338,
   "live_match": 5,
   "events": [
@@ -318,6 +318,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "34b7d7df9c966f3ee07a4775aad1e982:81bcfeb4e47b6b00d1c5b4be761435b3"
+        },
+        {
+          "name": "fancode - Aq",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
         }
       ],
       "status": "LIVE"
