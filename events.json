@@ -1,7 +1,7 @@
 {
-  "last_updated": "13 Dec 2026, 02:00:28 AM BST",
-  "last_updated_iso": "2026-12-12T20:00:28.398Z",
-  "total_events": 281,
+  "last_updated": "13 Dec 2026, 02:10:21 AM BST",
+  "last_updated_iso": "2026-12-12T20:10:21.069Z",
+  "total_events": 280,
   "live_match": 11,
   "events": [
     {
@@ -553,36 +553,29 @@
       "status": "LIVE"
     },
     {
-      "id": "3848",
+      "id": "3849",
       "date": "13/12/2026",
-      "time": "12:00 AM",
+      "time": "2:30 AM",
       "league": "Football | Liga Portugal",
-      "team1": "Maritimo",
-      "team2": "Rio Ave",
-      "logo1": "https://img.sofascore.com/api/v1/team/3007/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3036/image",
+      "team1": "Gil Vicente",
+      "team2": "Sporting",
+      "logo1": "https://img.sofascore.com/api/v1/team/3010/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3001/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
       "isHot": false,
       "visibility": "public",
       "streams": [
         {
           "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         },
         {
           "name": "Server - 2",
-          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-9.flv?auth_key=3000001797096151-0-0-a00f5b6425655f9e4a2b6e0c8f3513d4",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.44/hls/hiii.m3u8",
-          "referer": "http://www.fawanews.sc/",
+          "url": "https://live1920.myloventransitcdn.com/livecdn/channel-17.flv?auth_key=3000001797103267-0-0-f5e2b8f0b83ba03b2d28ecf50491adf0",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -629,6 +622,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "name": "CazeTv - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
         }
       ],
       "status": "LIVE"
@@ -995,21 +995,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2950/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2962/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3849",
-      "date": "13/12/2026",
-      "time": "2:30 AM",
-      "league": "Football | Liga Portugal",
-      "team1": "Gil Vicente",
-      "team2": "Sporting",
-      "logo1": "https://img.sofascore.com/api/v1/team/3010/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3001/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
