@@ -1,6 +1,6 @@
 {
-  "last_updated": "12 Dec 2026, 08:00:27 AM BST",
-  "last_updated_iso": "2026-12-12T02:00:27.837Z",
+  "last_updated": "12 Dec 2026, 08:10:21 AM BST",
+  "last_updated_iso": "2026-12-12T02:10:21.778Z",
   "total_events": 339,
   "live_match": 3,
   "events": [
@@ -23,6 +23,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "name": "sonyliv - aq",
+          "url": "https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1112/ENG/master.m3u8?hdnea=exp=1797090229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6bdbf225eb8fd0c81dab10dc85f1b25e406d15b656a5e978e1d1cacf81635add",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -109,6 +116,20 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gfas3te2c/out/v1/fc1de361aa494438ba0c7c2e7ac5940c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "99feff61749af782f0a2e7a046520f16:672fe035fb77c964a088c33ca0cc9171"
         }
       ],
       "status": "LIVE"
