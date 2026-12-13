@@ -1,7 +1,7 @@
 {
-  "last_updated": "13 Dec 2026, 02:40:18 PM BST",
-  "last_updated_iso": "2026-12-13T08:40:18.150Z",
-  "total_events": 269,
+  "last_updated": "13 Dec 2026, 02:50:18 PM BST",
+  "last_updated_iso": "2026-12-13T08:50:18.904Z",
+  "total_events": 268,
   "live_match": 3,
   "events": [
     {
@@ -126,14 +126,14 @@
       "status": "LIVE"
     },
     {
-      "id": "3866",
+      "id": "3867",
       "date": "13/12/2026",
-      "time": "10:30 AM",
+      "time": "3:00 PM",
       "league": "Cricket | DP World Women's U19 Asia Cup",
-      "team1": "Indonesia Women U19",
-      "team2": "Thailand Women U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/4829/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/4730/image",
+      "team1": "India Women U19",
+      "team2": "Pakistan Women U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187754/image",
       "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
       "isHot": false,
       "visibility": "public",
@@ -154,17 +154,10 @@
         },
         {
           "name": "sonyliv - (bd)",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797187436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b091b585673ff2759ecc678599d39e643e15959ce63b77dacb7ba4502d59a604",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797193617~acl=/*~id=97629229172593732273909191453842~hmac=63214a882a6642f4d470e0fcc0162610bda8e2e01015fdf98abafa0cb9d88148",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
-        },
-        {
-          "name": "STARZPLAY - AQ",
-          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
         }
       ],
       "status": "LIVE"
@@ -209,6 +202,13 @@
           "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "WILLOW Sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
         }
       ],
       "status": "LIVE"
@@ -733,21 +733,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3052/image",
       "logo2": "https://img.sofascore.com/api/v1/team/3051/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:12.png/v4/Competitions/light/78",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3867",
-      "date": "13/12/2026",
-      "time": "3:00 PM",
-      "league": "Cricket | DP World Women's U19 Asia Cup",
-      "team1": "India Women U19",
-      "team2": "Pakistan Women U19",
-      "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187754/image",
-      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
       "isHot": false,
       "visibility": "public",
       "streams": [],
