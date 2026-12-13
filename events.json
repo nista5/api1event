@@ -1,6 +1,6 @@
 {
-  "last_updated": "14 Dec 2026, 02:40:18 AM BST",
-  "last_updated_iso": "2026-12-13T20:40:18.559Z",
+  "last_updated": "14 Dec 2026, 02:50:17 AM BST",
+  "last_updated_iso": "2026-12-13T20:50:17.800Z",
   "total_events": 227,
   "live_match": 10,
   "events": [
@@ -135,6 +135,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
+        },
+        {
+          "name": "Server 18",
+          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
         }
       ],
       "status": "LIVE"
