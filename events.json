@@ -1,8 +1,8 @@
 {
-  "last_updated": "14 Dec 2026, 02:30:22 AM BST",
-  "last_updated_iso": "2026-12-13T20:30:22.991Z",
+  "last_updated": "14 Dec 2026, 02:40:18 AM BST",
+  "last_updated_iso": "2026-12-13T20:40:18.559Z",
   "total_events": 227,
-  "live_match": 9,
+  "live_match": 10,
   "events": [
     {
       "id": "3872",
@@ -337,6 +337,13 @@
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.47/hls/KKKK.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -508,6 +515,43 @@
         {
           "name": "Server - 3",
           "url": "http://193.47.62.44/hls/YCCC.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3881",
+      "date": "14/12/2026",
+      "time": "2:30 AM",
+      "league": "Football | Liga Portugal",
+      "team1": "Porto",
+      "team2": "Amadora",
+      "logo1": "https://img.sofascore.com/api/v1/team/3002/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3035/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel24.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-24.flv?auth_key=3000001797193276-0-0-e517d64e10df2142863693165f6d77fe",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.47/hls/KKKKA.m3u8",
           "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
@@ -712,21 +756,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2686/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2713/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3881",
-      "date": "14/12/2026",
-      "time": "2:30 AM",
-      "league": "Football | Liga Portugal",
-      "team1": "Porto",
-      "team2": "Amadora",
-      "logo1": "https://img.sofascore.com/api/v1/team/3002/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3035/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
