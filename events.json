@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 01:40:17 PM BST",
-  "last_updated_iso": "2026-12-13T07:40:17.953Z",
+  "last_updated": "13 Dec 2026, 01:50:17 PM BST",
+  "last_updated_iso": "2026-12-13T07:50:17.861Z",
   "total_events": 269,
   "live_match": 2,
   "events": [
@@ -158,6 +158,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "STARZPLAY - AQ",
+          "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
         }
       ],
       "status": "LIVE"
