@@ -1,8 +1,8 @@
 {
-  "last_updated": "13 Dec 2026, 02:00:27 PM BST",
-  "last_updated_iso": "2026-12-13T08:00:27.019Z",
+  "last_updated": "13 Dec 2026, 02:10:22 PM BST",
+  "last_updated_iso": "2026-12-13T08:10:22.610Z",
   "total_events": 269,
-  "live_match": 2,
+  "live_match": 3,
   "events": [
     {
       "id": "3671",
@@ -165,6 +165,36 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3868",
+      "date": "13/12/2026",
+      "time": "2:30 PM",
+      "league": "Cricket | One Day International",
+      "team1": "India",
+      "team2": "Sri Lanka",
+      "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187756/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0"
         }
       ],
       "status": "LIVE"
@@ -704,21 +734,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
       "logo2": "https://img.sofascore.com/api/v1/team/187754/image",
       "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3868",
-      "date": "13/12/2026",
-      "time": "2:30 PM",
-      "league": "Cricket | One Day International",
-      "team1": "India",
-      "team2": "Sri Lanka",
-      "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187756/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
       "isHot": false,
       "visibility": "public",
       "streams": [],
