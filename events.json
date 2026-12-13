@@ -1,9 +1,148 @@
 {
-  "last_updated": "13 Dec 2026, 04:50:20 PM BST",
-  "last_updated_iso": "2026-12-13T10:50:20.657Z",
+  "last_updated": "13 Dec 2026, 05:00:34 PM BST",
+  "last_updated_iso": "2026-12-13T11:00:34.008Z",
   "total_events": 267,
-  "live_match": 4,
+  "live_match": 7,
   "events": [
+    {
+      "id": "3837",
+      "date": "13/12/2026",
+      "time": "5:30 PM",
+      "league": "Football | Indian Super League",
+      "team1": "Mumbai City",
+      "team2": "East Bengal",
+      "logo1": "https://img.sofascore.com/api/v1/team/174600/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/40655/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "sonyliv (eng)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv (hin)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1312/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv (ben)",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1312/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797202125~acl=/*~id=64991181793795822181630802279949~hmac=bda97e87465a21fa5c12fc45192fd7b9eabc3799e67c77e6675f9a803547db26",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel27.flv?wsSecret=f98cddd2f85d02b21e6660903c3444b2&wsABSTime=1797196948",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel27/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3840",
+      "date": "13/12/2026",
+      "time": "5:30 PM",
+      "league": "Football | Serie A",
+      "team1": "Lazio",
+      "team2": "AS Roma",
+      "logo1": "https://img.sofascore.com/api/v1/team/2699/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2702/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "TNT SPORTS FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "name": "SPORT 1 CZ - AQ",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-2.flv?auth_key=3000001797153721-0-0-6293e68156ff5d6ed18a1f327cb42709",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=bfbac9f93b26c84ab814fb87e1a7431c&wsABSTime=1797196922",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797153722-0-0-6dfaeacc2642405d2748effcffac83e0",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3844",
+      "date": "13/12/2026",
+      "time": "5:15 PM",
+      "league": "Football | Eredivisie",
+      "team1": "PSV",
+      "team2": "Telstar",
+      "logo1": "https://img.sofascore.com/api/v1/team/2952/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2972/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel15.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797153839-0-0-0cf483abcf4586d739ab14053ff2e188",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
     {
       "id": "3861",
       "date": "13/12/2026",
@@ -383,21 +522,6 @@
       "status": "ENDED"
     },
     {
-      "id": "3837",
-      "date": "13/12/2026",
-      "time": "5:30 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Mumbai City",
-      "team2": "East Bengal",
-      "logo1": "https://img.sofascore.com/api/v1/team/174600/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/40655/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
       "id": "3838",
       "date": "13/12/2026",
       "time": "8:00 PM",
@@ -407,21 +531,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/40078/image",
       "logo2": "https://img.sofascore.com/api/v1/team/174594/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3840",
-      "date": "13/12/2026",
-      "time": "5:30 PM",
-      "league": "Football | Serie A",
-      "team1": "Lazio",
-      "team2": "AS Roma",
-      "logo1": "https://img.sofascore.com/api/v1/team/2699/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2702/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
@@ -452,21 +561,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2690/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2693/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3844",
-      "date": "13/12/2026",
-      "time": "5:15 PM",
-      "league": "Football | Eredivisie",
-      "team1": "PSV",
-      "team2": "Telstar",
-      "logo1": "https://img.sofascore.com/api/v1/team/2952/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2972/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
       "isHot": false,
       "visibility": "public",
       "streams": [],
