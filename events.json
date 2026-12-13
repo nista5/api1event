@@ -1,6 +1,6 @@
 {
-  "last_updated": "13 Dec 2026, 02:20:20 PM BST",
-  "last_updated_iso": "2026-12-13T08:20:20.441Z",
+  "last_updated": "13 Dec 2026, 02:30:31 PM BST",
+  "last_updated_iso": "2026-12-13T08:30:31.946Z",
   "total_events": 269,
   "live_match": 3,
   "events": [
@@ -202,6 +202,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "name": "Tapmad - (bd)",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
