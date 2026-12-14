@@ -1,6 +1,6 @@
 {
-  "last_updated": "14 Dec 2026, 06:10:17 AM BST",
-  "last_updated_iso": "2026-12-14T00:10:17.810Z",
+  "last_updated": "14 Dec 2026, 06:20:18 AM BST",
+  "last_updated_iso": "2026-12-14T00:20:18.392Z",
   "total_events": 223,
   "live_match": 6,
   "events": [
@@ -668,7 +668,7 @@
       "team1": "Pakistan Women U19",
       "team2": "Indonesia Women U19",
       "logo1": "https://img.sofascore.com/api/v1/team/187754/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/4829/image",
       "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
       "isHot": false,
       "visibility": "public",
@@ -788,7 +788,7 @@
       "team1": "Bologna",
       "team2": "Palermo",
       "logo1": "https://img.sofascore.com/api/v1/team/2685/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/2715/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/328/image",
       "isHot": false,
       "visibility": "public",
