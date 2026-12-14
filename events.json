@@ -1,9 +1,46 @@
 {
-  "last_updated": "14 Dec 2026, 04:20:23 PM BST",
-  "last_updated_iso": "2026-12-14T10:20:23.073Z",
+  "last_updated": "14 Dec 2026, 04:30:25 PM BST",
+  "last_updated_iso": "2026-12-14T10:30:25.147Z",
   "total_events": 216,
-  "live_match": 1,
+  "live_match": 2,
   "events": [
+    {
+      "id": "3875",
+      "date": "14/12/2026",
+      "time": "8:00 PM",
+      "league": "Football | Indian Super League",
+      "team1": "Kerala Blasters",
+      "team2": "Punjab FC",
+      "logo1": "https://img.sofascore.com/api/v1/team/174598/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/230661/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Sony SPORTS TEN 2 hd",
+          "url": "http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.2.HD&sm=.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797240194-0-0-3b70f8d2704ab06a3bf09d0af9298d9d",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
     {
       "id": "3886",
       "date": "14/12/2026",
@@ -82,21 +119,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3875",
-      "date": "14/12/2026",
-      "time": "8:00 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Kerala Blasters",
-      "team2": "Punjab FC",
-      "logo1": "https://img.sofascore.com/api/v1/team/174598/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/230661/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3878",
