@@ -1,6 +1,6 @@
 {
-  "last_updated": "15 Dec 2026, 02:10:20 AM BST",
-  "last_updated_iso": "2026-12-14T20:10:20.458Z",
+  "last_updated": "15 Dec 2026, 02:20:19 AM BST",
+  "last_updated_iso": "2026-12-14T20:20:19.050Z",
   "total_events": 211,
   "live_match": 6,
   "events": [
@@ -100,6 +100,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "fubo sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
         }
       ],
       "status": "LIVE"
