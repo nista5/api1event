@@ -1,8 +1,8 @@
 {
-  "last_updated": "14 Dec 2026, 08:20:27 PM BST",
-  "last_updated_iso": "2026-12-14T14:20:27.077Z",
+  "last_updated": "14 Dec 2026, 08:30:27 PM BST",
+  "last_updated_iso": "2026-12-14T14:30:27.530Z",
   "total_events": 215,
-  "live_match": 5,
+  "live_match": 8,
   "events": [
     {
       "id": "3875",
@@ -51,6 +51,29 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3878",
+      "date": "14/12/2026",
+      "time": "11:30 PM",
+      "league": "Football | Serie A",
+      "team1": "Atalanta",
+      "team2": "Genoa",
+      "logo1": "https://img.sofascore.com/api/v1/team/2686/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2713/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "SPORT1 CZ FHD",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ],
       "status": "LIVE"
@@ -174,6 +197,73 @@
       "status": "LIVE"
     },
     {
+      "id": "3889",
+      "date": "15/12/2026",
+      "time": "1:45 AM",
+      "league": "Football | Serie A",
+      "team1": "Juventus",
+      "team2": "Monza",
+      "logo1": "https://img.sofascore.com/api/v1/team/2687/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2729/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "SPORT1 CZ FHD",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3890",
+      "date": "15/12/2026",
+      "time": "2:15 AM",
+      "league": "Football | Liga Portugal",
+      "team1": "Benfica",
+      "team2": "Braga",
+      "logo1": "https://img.sofascore.com/api/v1/team/3006/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2999/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "SportDigital FussBall",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "name": "DSPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+        },
+        {
+          "name": "beIN SPORTS FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "name": "beIN ESPNAOL FHD",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3893",
       "date": "15/12/2026",
       "time": "2:00 AM",
@@ -202,51 +292,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3878",
-      "date": "14/12/2026",
-      "time": "11:30 PM",
-      "league": "Football | Serie A",
-      "team1": "Atalanta",
-      "team2": "Genoa",
-      "logo1": "https://img.sofascore.com/api/v1/team/2686/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2713/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3889",
-      "date": "15/12/2026",
-      "time": "1:45 AM",
-      "league": "Football | Serie A",
-      "team1": "Juventus",
-      "team2": "Monza",
-      "logo1": "https://img.sofascore.com/api/v1/team/2687/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2729/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3890",
-      "date": "15/12/2026",
-      "time": "2:15 AM",
-      "league": "Football | Liga Portugal",
-      "team1": "Benfica",
-      "team2": "Braga",
-      "logo1": "https://img.sofascore.com/api/v1/team/3006/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2999/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3891",
