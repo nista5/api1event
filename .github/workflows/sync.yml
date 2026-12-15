@@ -1,10 +1,8 @@
+
 name: Sync Sports Events
 
 on:
   workflow_dispatch:
-  # অটো সিংক চাইলে নিচের দুই লাইনের # তুলে দিন (প্রতি ৩০ মিনিটে)
-  # schedule:
-  #   - cron: "*/30 * * * *"
 
 permissions:
   contents: write
@@ -19,34 +17,59 @@ jobs:
     timeout-minutes: 3
 
     steps:
-      - name: Checkout repo
+      # 1. Checkout Public Repository
+      - name: Checkout Public repo
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      # 2. Checkout Private Repository
+      - name: Checkout Private sync script
+        uses: actions/checkout@v4
+        with:
+          repository: nista5/api1event-private
+          token: ${{ secrets.PRIVATE_SYNC_TOKEN }}
+          path: private-source
+          persist-credentials: false
+
+      # 3. Setup Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "24"
 
+      # 4. Check private script
+      - name: Check private script
+        run: |
+          test -f private-source/scripts/sync.js
+          echo "Private sync script found."
+
+      # 5. Git config
       - name: Git config
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
+      # 6. Sync from API using private script
       - name: Sync from API
-        # Secrets সেট করা না থাকলে scripts/sync.js এর ডিফল্ট ভ্যালু ব্যবহার হবে
         env:
           API_URL: ${{ secrets.API_URL }}
           HMAC_SECRET: ${{ secrets.HMAC_SECRET }}
           AES_KEY: ${{ secrets.AES_KEY }}
           AES_IV: ${{ secrets.AES_IV }}
-        run: node scripts/sync.js
+        run: |
+          node private-source/scripts/sync.js
 
+      # 7. Commit & Push public events.json
       - name: Commit & Push
         run: |
           git add events.json
-          git diff --cached --quiet && echo "No changes to commit" && exit 0
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+
           git commit -m "sync: $(TZ='Asia/Dhaka' date +'%I:%M:%S %p')"
-          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git pull --rebase origin "${GITHUB_REF_NAME}"
           git push
