@@ -4,12 +4,13 @@ name: Sync Sports Events
 on:
   workflow_dispatch:
 
-  # প্রতি ৩০ মিনিটে অটো সিংক
+  # প্রতি ৩০ মিনিটে অটো সিংক চালাতে চাইলে
+  # নিচের schedule অংশের comment তুলে দেবে।
   # schedule:
   #   - cron: "*/30 * * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: sync-sports-events
@@ -21,71 +22,47 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      # 1. Checkout Public Repository
-      - name: Checkout Public repo
-        uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fetch-depth: 1
-          persist-credentials: true
-
-      # 2. Checkout Private Repository
-      - name: Checkout Private sync script
+      # 1. Checkout Private Repository
+      - name: Checkout Private Repository
         uses: actions/checkout@v4
         with:
           repository: nista5/api1event-private
           token: ${{ secrets.PRIVATE_SYNC_TOKEN }}
           path: private-source
-          persist-credentials: false
+          persist-credentials: true
+          fetch-depth: 0
 
-      # 3. Setup Node.js
+      # 2. Setup Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "24"
 
-      # 4. Check Private Script
-      - name: Check private script
+      # 3. Check Private Script
+      - name: Check Private Script
         run: |
           test -f private-source/scripts/sync.js
           echo "Private sync script found."
 
-      # 5. Git config
-      - name: Git config
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      # 6. Sync from API using Private Script
+      # 4. Run Private Script
       - name: Sync from API
+        working-directory: private-source
         env:
           API_URL: ${{ secrets.API_URL }}
           HMAC_SECRET: ${{ secrets.HMAC_SECRET }}
           AES_KEY: ${{ secrets.AES_KEY }}
           AES_IV: ${{ secrets.AES_IV }}
         run: |
-          node private-source/scripts/sync.js
+          node scripts/sync.js
 
-      # 7. Check generated Private JSON
-      - name: Check Private JSON
-        run: |
-          test -s private-source/events.json
-          node -e "
-            const fs = require('fs');
-            JSON.parse(fs.readFileSync('private-source/events.json', 'utf8'));
-            console.log('Private JSON validation successful');
-          "
-
-      # 8. Copy JSON to Public Repository
-      - name: Copy events.json
-        run: |
-          cp private-source/events.json events.json
-          test -s events.json
-          echo "Public events.json prepared successfully."
-
-      # 9. Validate Public JSON
+      # 5. Validate Private JSON
       - name: Validate events.json
+        working-directory: private-source
         run: |
+          set -e
+
+          test -s events.json
+
           node -e "
             const fs = require('fs');
             const data = JSON.parse(fs.readFileSync('events.json', 'utf8'));
@@ -99,8 +76,16 @@ jobs:
             console.log('LIVE matches:', data.live_match);
           "
 
-      # 10. Commit & Push Public JSON
-      - name: Commit & Push
+      # 6. Git config
+      - name: Git config
+        working-directory: private-source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # 7. Commit & Push to Private Repository
+      - name: Commit & Push Private JSON
+        working-directory: private-source
         run: |
           set -e
 
@@ -113,6 +98,8 @@ jobs:
 
           git commit -m "sync: $(TZ='Asia/Dhaka' date +'%I:%M:%S %p')"
 
-          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git pull --rebase origin main
 
-          git push
+          git push origin HEAD:main
+
+          echo "Private events.json updated successfully."
