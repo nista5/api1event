@@ -1,22 +1,23 @@
 
-name: Update Tonight Events
+name: Sync Sports Events
 
 on:
   workflow_dispatch:
 
-  # প্রতি ৩০ মিনিটে চালাতে চাইলে comment তুলে দেবে।
+  # প্রতি ৩০ মিনিটে অটো সিংক চালাতে চাইলে
+  # নিচের schedule অংশের comment তুলে দেবে।
   # schedule:
   #   - cron: "*/30 * * * *"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: update-events
-  cancel-in-progress: true
+  group: sync-sports-events
+  cancel-in-progress: false
 
 jobs:
-  fetch:
+  sync:
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
@@ -25,76 +26,82 @@ jobs:
       - name: Checkout Public repo
         uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
 
       # 2. Checkout Private Repository
-      - name: Checkout Private repo
+      - name: Checkout Private sync script
         uses: actions/checkout@v4
         with:
-          repository: nista5/new-sports-private
-          token: ${{ secrets.PRIVATE_FETCH_TOKEN }}
+          repository: nista5/api1event-private
+          token: ${{ secrets.PRIVATE_SYNC_TOKEN }}
           path: private-source
+          persist-credentials: false
 
-      # 3. Setup Python
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      # 3. Setup Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
+          node-version: "24"
 
       # 4. Check Private Script
-      - name: Check private files
+      - name: Check private script
         run: |
-          test -f private-source/scripts/fetch_events.py
-          echo "Private script found."
+          test -f private-source/scripts/sync.js
+          echo "Private sync script found."
 
-      # 5. Fetch & Process JSON
-      - name: Fetch & process JSON
-        working-directory: private-source
-        run: |
-          python3 scripts/fetch_events.py
-
-      # 6. Validate Private JSON
-      - name: Validate JSON
-        working-directory: private-source
-        run: |
-          test -s tonight-events.json
-
-          python3 - <<'PY'
-          import json
-
-          with open("tonight-events.json", "r", encoding="utf-8") as f:
-              data = json.load(f)
-
-          for key in ("live", "upcoming", "recent"):
-              if not isinstance(data.get(key), list):
-                  raise ValueError(f"Invalid {key} data")
-
-          print("JSON validation successful")
-          print("Total:", data.get("count"))
-          print("LIVE:", data.get("liveCount"))
-          print("UPCOMING:", data.get("upcomingCount"))
-          print("RECENT:", data.get("recentCount"))
-          PY
-
-      # 7. Git config
+      # 5. Git config
       - name: Git config
-        working-directory: private-source
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      # 8. Commit & Push to Private Repository
-      - name: Commit & Push Private JSON
-        working-directory: private-source
+      # 6. Sync from API using Private Script
+      - name: Sync from API
+        env:
+          API_URL: ${{ secrets.API_URL }}
+          HMAC_SECRET: ${{ secrets.HMAC_SECRET }}
+          AES_KEY: ${{ secrets.AES_KEY }}
+          AES_IV: ${{ secrets.AES_IV }}
         run: |
-          git add tonight-events.json
+          node private-source/scripts/sync.js
+
+      # 7. Copy JSON to Public Repository
+      - name: Copy events.json
+        run: |
+          test -s private-source/events.json
+          cp private-source/events.json events.json
+          test -s events.json
+          echo "Public events.json prepared successfully."
+
+      # 8. Validate JSON
+      - name: Validate events.json
+        run: |
+          node -e "
+            const fs = require('fs');
+            const data = JSON.parse(fs.readFileSync('events.json', 'utf8'));
+
+            if (!Array.isArray(data.events)) {
+              throw new Error('Invalid events format');
+            }
+
+            console.log('JSON validation successful');
+            console.log('Total events:', data.total_events);
+            console.log('LIVE matches:', data.live_match);
+          "
+
+      # 9. Commit & Push Public JSON
+      - name: Commit & Push
+        run: |
+          git add events.json
 
           if git diff --cached --quiet; then
-            echo "No changes — skipping commit"
+            echo "No changes to commit"
             exit 0
           fi
 
-          git commit -m "update tonight-events $(TZ='Asia/Dhaka' date +'%Y-%m-%d %I:%M:%S %p')"
+          git commit -m "sync: $(TZ='Asia/Dhaka' date +'%I:%M:%S %p')"
 
-          git pull --rebase origin HEAD
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+
           git push
