@@ -4,8 +4,7 @@ name: Sync Sports Events
 on:
   workflow_dispatch:
 
-  # প্রতি ৩০ মিনিটে অটো সিংক চালাতে চাইলে
-  # নিচের schedule অংশের comment তুলে দেবে।
+  # প্রতি ৩০ মিনিটে অটো সিংক
   # schedule:
   #   - cron: "*/30 * * * *"
 
@@ -28,6 +27,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 1
+          persist-credentials: true
 
       # 2. Checkout Private Repository
       - name: Checkout Private sync script
@@ -54,7 +54,7 @@ jobs:
       - name: Git config
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       # 6. Sync from API using Private Script
       - name: Sync from API
@@ -66,15 +66,24 @@ jobs:
         run: |
           node private-source/scripts/sync.js
 
-      # 7. Copy JSON to Public Repository
-      - name: Copy events.json
+      # 7. Check generated Private JSON
+      - name: Check Private JSON
         run: |
           test -s private-source/events.json
+          node -e "
+            const fs = require('fs');
+            JSON.parse(fs.readFileSync('private-source/events.json', 'utf8'));
+            console.log('Private JSON validation successful');
+          "
+
+      # 8. Copy JSON to Public Repository
+      - name: Copy events.json
+        run: |
           cp private-source/events.json events.json
           test -s events.json
           echo "Public events.json prepared successfully."
 
-      # 8. Validate JSON
+      # 9. Validate Public JSON
       - name: Validate events.json
         run: |
           node -e "
@@ -90,9 +99,11 @@ jobs:
             console.log('LIVE matches:', data.live_match);
           "
 
-      # 9. Commit & Push Public JSON
+      # 10. Commit & Push Public JSON
       - name: Commit & Push
         run: |
+          set -e
+
           git add events.json
 
           if git diff --cached --quiet; then
